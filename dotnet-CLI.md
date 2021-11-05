@@ -10,7 +10,7 @@ using `dotnet --info` gives you everything, SDKs installed and available runtime
 
 `dotnet --list-runtimes` gives just the runtimes and `dotnet --list-sdks` gives just the sdks
 
-### Create
+### Projects
 
 Create different types of apps depending on what templates you have installed
 
