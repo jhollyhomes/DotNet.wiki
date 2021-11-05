@@ -1,0 +1,1 @@
+This wiki is used to store notes on anything .Net
