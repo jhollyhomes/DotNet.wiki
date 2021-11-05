@@ -17,6 +17,7 @@ Create different types of apps depending on what templates you have installed
 `dotnet new --help`
 
 `dotnet new webapp -n MyApp`
+
 `dotnet new mstest -n MyTests`
 
 ### Solutions
@@ -24,5 +25,7 @@ Create different types of apps depending on what templates you have installed
 Create solution and add project to it
 
 `dotnet new sln -n MySolution`
+
 `dotnet sln add src/MyApp`
+
 `dotnet sln add tests/MyTests.csproj`
