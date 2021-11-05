@@ -29,3 +29,7 @@ Create solution and add project to it
 `dotnet sln add src/MyApp`
 
 `dotnet sln add tests/MyTests.csproj`
+
+### Templates
+
+`dotnet new --list`
