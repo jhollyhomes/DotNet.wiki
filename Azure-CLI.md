@@ -5,6 +5,12 @@ Notes on azure cli commands and kubernetes cli commands
 
 then to switch default subscription for that tenant
 
-'az account set --subscription "subscription name"'
+`az account set --subscription "subscription name"`
 
-to connect to 
+to config aks
+
+`az aks get-credentials --resource-group demo-rg --name my-aks-cluster`
+
+This downloads the credentials so you can use kubctl commands
+
+`kubctl config view`
