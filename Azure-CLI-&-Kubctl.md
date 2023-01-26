@@ -22,3 +22,12 @@ Get a list of nodes
 
 Get list of namespaces
 `kubectl get namespaces`
+
+Get Pods which are your workloads
+`kubectl get pods --all-namespaces`
+
+Get everything that has been created
+`kubectl get all --all-namespaces`
+
+
+
