@@ -13,6 +13,12 @@ to connect to Aks
 
 `az aks get-credentials --resource-group demo-rg --name my-aks-cluster`
 
-This downloads the credentials so you can use kubctl commands
+This downloads the credentials so you can use kubectl commands
 
-`kubctl config view`
+`kubectl config view`
+
+Get a list of nodes
+`kubectl get nodes`  or `kubectl get nodes -o wide`
+
+Get list of namespaces
+`kubectl get namespaces`
