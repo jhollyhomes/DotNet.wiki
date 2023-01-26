@@ -1,5 +1,7 @@
 Notes on azure cli commands and kubernetes cli commands
 
+_You can go to shell.azure.com in order to run these commands._
+
 `az login`
 `az login --tenant 11111-11111-11111-11111-11111`
 
