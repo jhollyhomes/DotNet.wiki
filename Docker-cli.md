@@ -28,6 +28,12 @@ Connect to the linux container
 
 `exit `to quit
 
+Start and stop docker containers
+
+docker start <container-name>
+
+docker stop <container-name>
+
 
 
 
