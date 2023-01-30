@@ -34,7 +34,15 @@ docker start <container-name>
 
 docker stop <container-name>
 
+To remove the docker container
 
+docker rm <container-name>
+
+To remove the docker image
+
+`docker images` to view what images are there
+
+`docker rmi <id>`  to remove the physical image
 
 
 
