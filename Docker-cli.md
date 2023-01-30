@@ -46,9 +46,14 @@ To remove the docker image
 
 ## Create a Container
 
-docker create --name <container-name> myappimage
+`docker create --name <container-name> myappimage`
 
+Now when displaying a list of containers you can see the container is there but not running
 
+Start the container 
+
+`docker start <container-name>`
+`<countainer-name>` to run the app
 
 
 
