@@ -18,6 +18,22 @@ To see a list of running containers
 
 `docker ps`
 
-docker ps -a
+use -q for id, use -a for all 
+
+`docker ps -a -q`
+
+Connect to the linux container
+
+`docker exec -it <container-name> /bin/sh`
+
+`exit `to quit
+
+
+
+
+
+
+
+
 
 
