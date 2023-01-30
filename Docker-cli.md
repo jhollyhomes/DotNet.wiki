@@ -18,7 +18,7 @@ To see a list of running containers
 
 `docker ps`
 
-use -q for id, use -a for all 
+use -q for id, use -a for all including stopped containers
 
 `docker ps -a -q`
 
