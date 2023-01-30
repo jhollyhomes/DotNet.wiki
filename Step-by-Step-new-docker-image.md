@@ -1,0 +1,41 @@
+# Create a new docker image for a webapi
+
+The following steps will be followed to create the docker image that can be published.
+
+* Create Web Api
+* Create Docker Image
+* Create a container
+* Run the container
+
+## Create the WebApi
+
+In visual studio create a new api project and include a docker file
+
+## Create the docker image
+
+using the docker cli create an image for the api project
+
+`docker build -t etz-api-v1 -f Dockerfile .`
+
+View docker images 
+
+`docker images`
+
+## Create Container
+
+use the --name argument to give the container a name followed by the name of the image to use
+
+`docker create --name etz-api-container_i1 etz-web-api-image`
+
+## Start the container
+
+docker start etz-api-container_i1
+
+## Browse to web page
+
+http://locahost:91/swagger/index.html
+
+## Stop the container
+
+
+
