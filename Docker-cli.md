@@ -1,10 +1,10 @@
-Docker cli commands
+# Docker cli commands
 
 `docker version`
 
 `docker login`
 
-Pull an image for docker from stack simplify
+### Pull an image for docker from stack simplify
 
 `docker pull stacksimplify/dockerintro-springboot-helloworld-rest-api:1.0.0-RELEASE`
 
@@ -44,7 +44,9 @@ To remove the docker image
 
 `docker rmi <id>`  to remove the physical image
 
+## Create a Container
 
+docker create --name <container-name> myappimage
 
 
 
