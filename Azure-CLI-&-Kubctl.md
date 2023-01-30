@@ -1,6 +1,6 @@
 Notes on azure cli commands and kubernetes cli commands
 
-_You can go to shell.azure.com in order to run these commands, it helps with authentication to AKS_
+_You can go to [https://shell.azure.com](https://shell.azure.com) in order to run these commands, it helps with authentication to AKS_
 
 `az login`
 `az login --tenant 11111-11111-11111-11111-11111`
