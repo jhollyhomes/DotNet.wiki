@@ -25,7 +25,7 @@ View docker images
 
 -d specified run container in background and -p specified port mapping
 
-`docker run -d -p 6001:80 <image-name> `
+`docker run -d -p 6001:80 -n <container-name> <image-name>`
 
 ## Create Container
 
@@ -35,13 +35,15 @@ use the --name argument to give the container a name followed by the name of the
 
 ## Start the container
 
-docker start etz-api-container_i1
+`docker start etz-api-container_i1`
 
 ## Browse to web page
 
-http://locahost:91/swagger/index.html
+`http://locahost:6001/weatherforcast`
 
 ## Stop the container
+
+`docker stop etz-api-container_i1`
 
 
 
