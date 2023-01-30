@@ -18,4 +18,6 @@ To see a list of running containers
 
 `docker ps`
 
+docker ps -a
+
 
