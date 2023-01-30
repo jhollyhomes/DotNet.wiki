@@ -15,11 +15,17 @@ In visual studio create a new api project and include a docker file
 
 using the docker cli create an image for the api project
 
-`docker build -t etz-api-v1 -f Dockerfile .`
+`docker build -t <image-name> -f Dockerfile .`
 
 View docker images 
 
 `docker images`
+
+## Run Docker image
+
+-d specified run container in background and -p specified port mapping
+
+`docker run -d -p 6001:80 <image-name> `
 
 ## Create Container
 
