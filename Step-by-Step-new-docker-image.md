@@ -25,7 +25,7 @@ View docker images
 
 -d specified run container in background and -p specified port mapping
 
-`docker run -d -p 6001:80 -n <container-name> <image-name>`
+`docker run -d -p 6001:80 --name <container-name> <image-name>`
 
 ## Create Container
 
