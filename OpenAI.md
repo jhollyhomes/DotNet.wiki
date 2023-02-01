@@ -43,3 +43,4 @@ Higher temperature will result in more diverse responses
 ## Tokens and Probabilities
 Models process text by breaking down into smaller units called **tokens**.  Tokens can be words, chunks of words or single characters.
 
+API Key: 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
