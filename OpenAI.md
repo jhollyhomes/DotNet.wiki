@@ -33,4 +33,13 @@ further examples to extend the number of responses
 |----------|----------|----------|
 | Suggest two names for a cat | Fluffy| Simba |
 
+## Adjustment of settings
+
+Temperature is a value between 0 and 1 i.e. 0.59
+
+Lower temperature i.e. 0 means responses will be more accurate and take less risks
+Higher temperature will result in more diverse responses
+
+## Tokens and Probabilities
+Models process text by breaking down into smaller units called **tokens**.  Tokens can be words, chunks of words or single characters.
 
