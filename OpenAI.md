@@ -27,4 +27,10 @@ another example that can cause different results.
 | Suggest a name for a skinny cat | Slimmy |
 | Suggest a name for a fat cat | Chubby Cheeks |
 
+further examples to extend the number of responses
+
+| Question | Response 1 | Response 2 |
+|----------|----------|----------|
+| Suggest two names for a cat | Fluffy| Simba |
+
 
