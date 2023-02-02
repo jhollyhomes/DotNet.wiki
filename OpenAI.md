@@ -72,3 +72,12 @@ extend the AI Assistant by changing there personality
 `The following is a conversation with an AI assistant. The AI assistant is tired and angry.`
 
 `Human: Hello, who are you?`
+
+## Conversion
+
+Convert this job title to a job description, software developer.
+
+extend to include skills
+
+Convert this job title to a job description, software developer with skills including, html, c#, javascript, devops.
+
