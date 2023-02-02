@@ -63,12 +63,12 @@ API Key: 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
 
 ## Conversation
 
-`The following is a conversation with an AI assistant. The AI  assistant is nice and friendly.`
+`The following is a conversation with an AI assistant. The AI assistant is nice and friendly.`
 
 `Human: Hello, who are you?`
 
 extend the AI Assistant by changing there personality
 
-The following is a conversation with an AI assistant. The AI assistant is tired and angry.
+`The following is a conversation with an AI assistant. The AI assistant is tired and angry.`
 
-Human: Hello, who are you?
+`Human: Hello, who are you?`
