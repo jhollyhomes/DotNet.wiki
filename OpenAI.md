@@ -92,3 +92,14 @@ The fresh forecast came as the Bank raised interest rates to 4% from 3.5%.
 It is the tenth increase in borrowing costs in a row and will add pressure to many households already struggling with the cost of living.
 The impact will be felt by borrowers through higher mortgage and loan costs, although it should also mean better returns for savers.
 Homeowners with a typical tracker mortgage will now pay about £49 more a month. Those on standard variable rate mortgages face a £31 increase.
+
+extract development skills from this text:
+
+Looking for web development (back end and/or front end) opportunities using modern coding
+approaches. Have almost 13 years experience with .net development, I also have 12+ years
+experience with SQL. My front end experience includes Angular, Typescript, bootstrap 3 and 4, asp.net,
+ajax, Razor, MVC, css3, HTML5, responsive design, javascript, and jQuery. Open to learning the
+language of your choice. I am a quick learner and I like to dig around in the code. I am also open to
+older web technologies. I have plenty of experience with WPF and winforms as well. I would describe
+myself as a passionate all-rounder. My ideal work location would be remote. I can work in Australia or
+Canada.
