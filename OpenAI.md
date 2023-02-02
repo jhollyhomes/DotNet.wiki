@@ -45,4 +45,15 @@ Models process text by breaking down into smaller units called **tokens**.  Toke
 
 API Key: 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
 
-https://github.com/jodendaal/OpenAI.Net
+## Classification
+
+`Decide whether a statements sentiment is good, bad, or neutral.`
+
+`Statement: "I hate it when the trains are on strike" `
+
+## Translation
+
+`Translate this into French, Spanish and Japanese:`
+
+`What rooms do you have available?`
+
