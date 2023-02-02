@@ -83,3 +83,12 @@ Convert this job title to a job description, software developer with skills incl
 
 ## Summarisation
 
+`Summarize this sentence for a child:`
+
+The UK is set to enter recession this year but it will be shorter and less severe than previously thought, according to the Bank of England.
+The slump is now expected to last just over a year rather than almost two as energy bills fall and price rises slow.
+As a result fewer people are likely to lose their jobs, but the economy remains fragile, said the Bank's governor Andrew Bailey.
+The fresh forecast came as the Bank raised interest rates to 4% from 3.5%.
+It is the tenth increase in borrowing costs in a row and will add pressure to many households already struggling with the cost of living.
+The impact will be felt by borrowers through higher mortgage and loan costs, although it should also mean better returns for savers.
+Homeowners with a typical tracker mortgage will now pay about £49 more a month. Those on standard variable rate mortgages face a £31 increase.
