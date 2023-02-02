@@ -75,11 +75,11 @@ extend the AI Assistant by changing there personality
 
 ## Conversion
 
-Convert this job title to a job description, software developer.
+`Convert this job title to a job description, software developer.`
 
 extend to include skills
 
-Convert this job title to a job description, software developer with skills including, html, c#, javascript, devops.
+`Convert this job title to a job description, software developer with skills including, html, c#, javascript, devops.`
 
 ## Summarisation
 
