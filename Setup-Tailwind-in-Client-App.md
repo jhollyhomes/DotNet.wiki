@@ -38,6 +38,9 @@ Add the following into the file.
 
 `@tailwind utilities;`
 
+Now you can run the command to create the app.css file
+
+`npx tailwindcss -i ./Styles/styles.css -o ./wwwroot/app.css --watch`
 
 
 
