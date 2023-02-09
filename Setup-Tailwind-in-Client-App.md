@@ -14,6 +14,12 @@ in the root of your project run
 
 This will install a package.json file
 
+add the following devDependencies to package.json file.
+
+`  "devDependencies": {`
+    `"tailwindcss": "^3.1.6"`
+  `}`
+
 `npx tailwindcss init`
 
 This will create a tailwind.config.js file
