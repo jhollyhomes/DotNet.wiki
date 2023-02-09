@@ -63,7 +63,7 @@ Add the following into the file.
 
 Now you can run the command to create the app.css file
 
-`npx tailwindcss -i ./Styles/styles.css -o ./wwwroot/app.css`
+`npx tailwindcss -i ./Styles/styles.css -o ./wwwroot/css/app.css`
 
 Once this creates the app.css file in the wwwroot directory you can simply reference it in your html file.
 
