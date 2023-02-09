@@ -32,9 +32,15 @@ Create a Styles folder and within it create a file called styles.css
 
 Add the following into the file.
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+`@tailwind base;`
+
+`@tailwind components;`
+
+`@tailwind utilities;`
+
+
+
+
 
 
 
