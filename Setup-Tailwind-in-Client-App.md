@@ -4,3 +4,16 @@ First thing to do is install nodejs and npm via the following link [https://node
 
 Once installed you can use npm to install tailwindcss
 
+`npm install -g tailwindcss`
+
+once tailwindcss is installed globally you can use npx cli for tailwind.
+
+in the root of your project run 
+
+npx tailwindcss init
+
+This will create a tailwind.config.js file
+
+
+
+
