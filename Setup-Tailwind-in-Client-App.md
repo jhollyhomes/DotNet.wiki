@@ -10,9 +10,15 @@ once tailwindcss is installed globally you can use npx cli for tailwind.
 
 in the root of your project run 
 
-npx tailwindcss init
+`npm init`
+
+This will install a package.json file
+
+`npx tailwindcss init`
 
 This will create a tailwind.config.js file
+
+
 
 
 
