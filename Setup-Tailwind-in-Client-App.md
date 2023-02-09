@@ -30,6 +30,7 @@ This will create a tailwind.config.js file
 
 Within the tailwind.config.js file you can setup the tailwind config.  The first thing required is to specify what files will be searched for tailwind css so that it can be added to the created tailwind file.
 
+```
 module.exports = {
     content: [
         "../Etz.Portal.Management/**/*.{html,razor}",
@@ -43,6 +44,7 @@ module.exports = {
     ],
     darkMode: 'class'
 }
+```
 
 Create a Styles folder and within it create a file called styles.css
 
