@@ -63,7 +63,19 @@ Add the following into the file.
 
 Now you can run the command to create the app.css file
 
-`npx tailwindcss -i ./Styles/styles.css -o ./wwwroot/app.css --watch`
+`npx tailwindcss -i ./Styles/styles.css -o ./wwwroot/app.css`
+
+Once this creates the app.css file in the wwwroot directory you can simply reference it in your html file.
+
+
+
+In order to keep it running whilst you are editing you files you can add
+
+`--watch`
+
+In order to minify the file you can add
+
+`--minify`
 
 
 
