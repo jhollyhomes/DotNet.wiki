@@ -18,11 +18,17 @@ add the following devDependencies to package.json file.
 
 `"devDependencies": {"tailwindcss": "^3.1.6" }`
 
+Now we can install the devDependencies
+
+`npm install`
+
 Now we need to setup tailwind configuration
 
 `npx tailwindcss init`
 
 This will create a tailwind.config.js file
+
+
 
 
 
