@@ -28,7 +28,13 @@ Now we need to setup tailwind configuration
 
 This will create a tailwind.config.js file
 
+Create a Styles folder and within it create a file called styles.css
 
+Add the following into the file.
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 
 
