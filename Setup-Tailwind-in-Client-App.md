@@ -16,9 +16,9 @@ This will install a package.json file
 
 add the following devDependencies to package.json file.
 
-`  "devDependencies": {`
-    `"tailwindcss": "^3.1.6"`
-  `}`
+`"devDependencies": {"tailwindcss": "^3.1.6" }`
+
+Now we need to setup tailwind configuration
 
 `npx tailwindcss init`
 
