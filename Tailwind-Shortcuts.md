@@ -29,8 +29,18 @@ shadow-sm shadow shaodw-md shadow-lg shadow-xl shadow-2xl shadow-inner shadow-no
 
 Actions performed on objects
 
+#### Hover
+
 ```
-<button class="bg-sky-500 hover:bg-sky-700 ...">
+<button class="bg-sky-500 hover:bg-sky-700">
+  Save changes
+</button>
+```
+
+#### Active & Focus
+
+```
+<button class="bg-violet-500 active:bg-violet-700 focus:outline-none focus:ring focus:ring-violet-300">
   Save changes
 </button>
 ```
