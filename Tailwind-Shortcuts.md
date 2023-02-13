@@ -25,3 +25,14 @@ border-red-100
 shadow-sm shadow shaodw-md shadow-lg shadow-xl shadow-2xl shadow-inner shadow-none
 ```
 
+## Actions
+
+Actions performed on objects
+
+```
+<button class="bg-sky-500 hover:bg-sky-700 ...">
+  Save changes
+</button>
+```
+
+
