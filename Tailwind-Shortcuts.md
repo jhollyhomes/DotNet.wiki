@@ -17,6 +17,7 @@ tracking-tighter tracking-tight tracking-normal tracking-wide tracking-wider tra
 rounded-none rounded-sm rounded rounded-md rounded-lg rounded-xl rounded-2xl rounded-3xl rounded-full
 border-0 border-2 border-4 border-8 border border-x-n
 border-red-100
+rounded-t-lg rounded-r-lg rounded-b-lg rounded-l-lg
 ```
 
 
