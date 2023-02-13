@@ -7,6 +7,10 @@ italic not-italic
 font-thin font-extralight font-light font-normal font-medium font-semibold font-bold font-extrabold font-black
 ```
 
+#### Letter Spacing
+```
+tracking-tighter tracking-tight tracking-normal tracking-wide tracking-wider tracking-widest
+```
 
 ## Borders
 ```
