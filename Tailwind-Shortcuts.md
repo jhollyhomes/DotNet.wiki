@@ -24,6 +24,7 @@ rounded-t-lg rounded-r-lg rounded-b-lg rounded-l-lg
 ## Shadow
 ```
 shadow-sm shadow shaodw-md shadow-lg shadow-xl shadow-2xl shadow-inner shadow-none
+shadow-black shadow-white shadow-indigo-300
 ```
 
 ## Actions
