@@ -33,3 +33,8 @@ Create solution and add project to it
 ### Templates
 
 `dotnet new --list`
+
+
+### Execution
+dotnet run -c Release
+
