@@ -38,8 +38,8 @@ Within the tailwind.config.js file you can setup the tailwind config.  The first
 ```
 module.exports = {
     content: [
-        "../Etz.Portal.Management/**/*.{html,razor}",
-        "../Etz.Portal.Components/**/*.razor",
+        "../Mms.App.Management/**/*.{html,razor}",
+        "../Mms.App.Components/**/*.razor",
     ],
     theme: {
         extend: {},
