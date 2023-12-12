@@ -36,5 +36,5 @@ Create solution and add project to it
 
 
 ### Execution
-dotnet run -c Release
+`dotnet run -c Release`
 
